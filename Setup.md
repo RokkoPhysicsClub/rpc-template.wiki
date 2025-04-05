@@ -9,6 +9,7 @@
 ## VSCodeの便利な拡張機能
 リンクを押すとダウンロードページに飛びます。
 - [Astro](https://marketplace.visualstudio.com/items?itemName=astro-build.astro-vscode)
+- [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
 
 ## リポジトリ作成から`npm install`まで
 

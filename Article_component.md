@@ -45,3 +45,19 @@ import Warn from "../../components/Warn.astro";
 
 <Warn>注意書き</Warn>
 ```
+
+### GitHub埋め込み
+GitHubのソースコードのパーマリンクから、GitHubの埋め込みを表示します。
+ソースコードに限らず、画像も表示できます。
+show_rawパラメータ(オプション値)にtrueを設定すると、画像でも元のデータを表示します。(主にSVG用の機能)
+![GitHub埋め込み](./img/article_component/github_embed.png)
+
+#### 使い方
+```html
+---
+いろいろ設定
+---
+import GitHubEmbed from "../../components/GitHubEmbed.astro";
+
+<GitHubEmbed permalink="GitHubのパーマリンク" show_raw={true/false}/>
+```
