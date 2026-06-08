@@ -46,6 +46,20 @@ import Warn from "../../components/Warn.astro";
 <Warn>注意書き</Warn>
 ```
 
+### エラー
+特に強調したい注意書きに使えます。
+![エラー](./img/article_component/error.png)
+
+#### 使い方
+```html
+---
+いろいろ設定
+---
+import Error from "../../components/Error.astro";
+
+<Error>重要な注意書き</Error>
+```
+
 ### GitHub埋め込み
 GitHubのソースコードのパーマリンクから、GitHubの埋め込みを表示します。
 ソースコードに限らず、画像も表示できます。

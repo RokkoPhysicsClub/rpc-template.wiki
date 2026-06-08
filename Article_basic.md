@@ -130,6 +130,6 @@ tags: []
 変換は[Squoosh](https://squoosh.app/)を利用するのがおすすめです。
 
 ## サイトの確認
-VSCodeでコンソールを開き、`npm run dev`を実行するとlocalhostでサイトを確認できます。
+VSCodeでコンソールを開き、`bun dev`を実行するとlocalhostでサイトを確認できます。
 
-スマホの表示が気になるなら、`npm run devh`を実行するとhttpサーバーが立ち、httpサーバーにアクセスするとスマホでも確認できるようになります。
+スマホの表示が気になるなら、`bun devh`を実行するとhttpサーバーが立ち、httpサーバーにアクセスするとスマホでも確認できるようになります。

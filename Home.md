@@ -2,6 +2,7 @@
 このテンプレートに関することが大体書いてあります。たぶん。
 
 ## 主要ライブラリ
+- [Bun](https://bun.com/)
 - [Astro.js](https://astro.build/)
 - [Vite](https://ja.vite.dev/)
 - [TypeScript](https://www.typescriptlang.org/)
@@ -16,13 +17,10 @@
 ## 進捗早見表
 - [ ] localhostが立ち上がった
 - [ ] `consts.ts`関連
-    - [ ] `BASE`を変更
-    - [ ] `SITE_TITLE`、`SITE_DESCRIPTION`を変更
+    - [ ] `YEAR`を変更
     - [ ] `TRACKING_ID`を設定
-    - [ ] `SITE_CREDIT`を更新
 - [ ] ランディングページ
     - [ ] 三役(又は部長)からのメッセージ
-    - [ ] 学年と期の対応表を書いた
     - [ ] Worksへのリンクと画像を更新した
     - [ ] 西暦の部分を変更した
 - [ ] Works
